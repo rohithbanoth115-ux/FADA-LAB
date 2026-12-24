@@ -1,0 +1,57 @@
+[
+    {
+        "roll_no": "101",
+        "name": "mounish",
+        "python": "85",
+        "maths": "90",
+        "english": "78",
+        "total": 253,
+        "grade": "A",
+        "attendance": 92,
+        "department": "Data Science"
+    },
+    {
+        "roll_no": "102",
+        "name": "ajay",
+        "python": "92",
+        "maths": "88",
+        "english": "95",
+        "total": 275,
+        "grade": "A+",
+        "attendance": 95,
+        "department": "Data Science"
+    },
+    {
+        "roll_no": "103",
+        "name": "mahesh",
+        "python": "65",
+        "maths": "70",
+        "english": "72",
+        "total": 207,
+        "grade": "C",
+        "attendance": 85,
+        "department": "Data Science"
+    },
+    {
+        "roll_no": "104",
+        "name": "praveen",
+        "python": "45",
+        "maths": "55",
+        "english": "60",
+        "total": 160,
+        "grade": "D",
+        "attendance": 78,
+        "department": "Data Science"
+    },
+    {
+        "roll_no": "105",
+        "name": "Bullet",
+        "python": "76",
+        "maths": "82",
+        "english": "80",
+        "total": 238,
+        "grade": "B",
+        "attendance": 88,
+        "department": "Data Science"
+    }
+]

@@ -1,0 +1,22 @@
+{
+    "101": {
+        "attendance": 92,
+        "department": "Data Science"
+    },
+    "102": {
+        "attendance": 95,
+        "department": "Data Science"
+    },
+    "103": {
+        "attendance": 85,
+        "department": "Data Science"
+    },
+    "104": {
+        "attendance": 78,
+        "department": "Data Science"
+    },
+    "105": {
+        "attendance": 88,
+        "department": "Data Science"
+    }
+}
